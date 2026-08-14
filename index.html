@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blooming Oasis - Home</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- DaisyUI CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-green-50">
+
+    <!-- Navbar -->
+    <div class="navbar bg-green-700 text-white px-6 full-navbar">
+        <div class="flex-1">
+            <a href="index.html" class="text-2xl font-bold">Blooming Oasis</a>
+        </div>
+        <div class="flex-none">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="products.html" class="nav-link">Products</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto mt-8 px-4">
+        <div class="hero bg-white rounded-lg shadow-md">
+            <div class="hero-content flex-col lg:flex-row">
+                <img src="https://images.openai.com/static-rsc-4/XFSNa_HdB5bmYlW3coaXrZ6QPIkNVOvtCc8D_T71dTNDZqckfxIhPhZkxSvtSHqMJHlnkIEg3-HEqQy-qO6rtEhDnIgyolwnu_apK3d4g3mz8hr_w7qyt1QaycdNu6vggqcToQoVkPfn3JFWGtxR3Qd9duh0wljUCDkr_YVgns8?purpose=inline" alt="Indoor Plants" class="rounded-lg w-full lg:w-1/2">
+                <div>
+                    <h1 class="text-4xl font-bold text-green-800">Transform Your Space with Nature</h1>
+                    <p class="py-6 text-gray-700">
+                         At <strong>Blooming Oasis</strong>, we offer a carefully selected collection of premium indoor plants
+                    and gardening essentials to help you create a healthier, greener living environment.
+                    Whether you're a beginner or an experienced plant lover, we're here to inspire and support your
+                    journey with expert care tips and high-quality plants.
+                    </p>
+                    <a href="products.html" class="btn bg-green-700 text-white hover:bg-green-800">View Plants</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plant Matchmaker Quiz -->
+    <section class="max-w-6xl mx-auto mt-10 px-4">
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold text-green-800 mb-4">Plant Matchmaker Quiz</h2>
+            <p class="mb-4 text-gray-700">Answer these simple questions and find a plant for you.</p>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                <div>
+                    <label class="font-semibold">Available Sunlight</label>
+                    <select id="sunlight" class="select select-bordered w-full mt-2">
+                        <option value="">Select Sunlight</option>
+                        <option value="low">Low Light</option>
+                        <option value="Indirect">Indirect Light</option>
+                        <option value="bright">Bright Light</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="font-semibold">Care Level</label>
+                    <select id="care" class="select select-bordered w-full mt-2">
+                        <option value="">Select One</option>
+                        <option value="easy">Easy Care</option>
+                        <option value="medium">Medium Care</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="font-semibold">Pet Friendly</label>
+                    <select id="pet" class="select select-bordered w-full mt-2">
+                        <option value="">Select One</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No Problem</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="quizBtn" class="btn bg-green-700 text-white hover:bg-green-800 mt-5">Find My Plant</button>
+
+            <p id="quizResult" class="mt-4 font-semibold text-green-800"></p>
+        </div>
+    </section>
+
+    <!-- Collage Section -->
+    <section class="max-w-6xl mx-auto mt-10 px-4">
+        <h2 class="text-3xl font-bold text-green-800 mb-4"> Featured Plant Collection</h2>
+         <p class="text-gray-600 mb-6">
+        Explore our carefully selected collection of beautiful indoor plants,
+        perfect for creating a fresh, healthy, and inspiring living space.
+    </p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <img src="https://images.openai.com/static-rsc-4/Se6AkZmtMbzCNx2M_2MFxErriI2b_8xZbIHCUE20aH52wMjMqJkzQF1lqaT0hWLpLE6tggqwW-A-_jJ5jENO51zoImNyfBRSuH_FBl7l3kymSM4HBAhgBs6agbHqc5eZPJF_qmI8-3jQCDKAAiXRzv5buWrcFvNNl9V2_ECWl6c?purpose=inline" alt="Plant" class="rounded-lg shadow-md h-48 w-full object-cover">
+            <img src="https://images.openai.com/static-rsc-4/6d021FaPV7IqZfvrDECamZikQkt8Q5N6R_SndR6CaGOn9kWuHu1YZRlaBcJv058CK_e_whRzhJnGn_QTzHJ4dzasi2JjFz_DAcuKMIAwMtgx7fTV4exJdpuwGGZBVTZUn0AQmAKgOC1r0S5AkHenamPSu4O9Pk9bTsnfvvYclbJOcDkdLP4yeXl7bLrVRNaA?purpose=fullsize" alt="Plant" class="rounded-lg shadow-md h-48 w-full object-cover">
+            <img src="https://images.openai.com/static-rsc-4/nHAhBqyF2NxUIEGTj-X7bkOt23tF9iXjPQta_wekDv5uW_IB7r3BncO94z2w7Ho_2xVqiqKbKvk0KvrBPOFZZMin9GULW7ol4M-snhaX7YFJ7Yt7hroOjVP9EBZsD8SqoGuUps2yHPg4JEsaRH63-tDL07rRXzxJHMiRa7UEvks?purpose=inline" alt="Plant" class="rounded-lg shadow-md h-48 w-full object-cover">
+            <img src="https://images.openai.com/static-rsc-4/akXDB8ANktYQntnnuIMmQvzXaNO6OzqFpZqkjkzHFRtyDOxzYDBifuJEq_MNqoN-MdJ_vxmC1gab5uf2ufSRT4DDujxR--7U_mbs3L1XFTvCoXHdpvhtBokZFSmnccctVUa6xP3-Zm8I_2HXcgkfpiLZ96CtGlEv-q3GMpybEWBeVYCuyidEg_RrYH8dxxJ-?purpose=fullsize">
+        </div>
+    </section>
+
+    <!-- Popular Houseplants -->
+    <section class="max-w-6xl mx-auto mt-10 px-4 mb-2">
+        <h2 class="text-3xl font-bold text-green-800 mb-4">Popular Houseplants</h2>
+         <p class="text-gray-600 mt-2 mb-6">
+            Discover our best-selling indoor plants, loved for their beauty,
+            air-purifying qualities, and easy maintenance.
+        </p>
+        <div class="grid md:grid-cols-3 gap-5">
+            <div class="card bg-white shadow-md">
+                <figure><img src="https://images.unsplash.com/photo-1545241047-6083a3684587?w=600&auto=format&fit=crop&q=80" alt="Monstera"></figure>
+                <div class="card-body">
+                    <h3 class="card-title">Monstera Deliciosa</h3>
+                    <p>Famous for its large split leaves, Monstera brings a modern tropical touch to any indoor space.</p>
+                </div>
+            </div>
+
+            <div class="card bg-white shadow-md">
+                <figure><img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?w=600&auto=format&fit=crop&q=80" alt="Snake Plant"></figure>
+                <div class="card-body">
+                    <h3 class="card-title">Snake Plant</h3>
+                    <p>A low-maintenance plant that thrives in various light conditions and helps improve indoor air quality.</p>
+                </div>
+            </div>
+
+            <div class="card bg-white shadow-md">
+                <figure><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600&auto=format&fit=crop&q=80" alt="Peace Lily"></figure>
+                <div class="card-body">
+                    <h3 class="card-title">Peace Lily</h3>
+                    <p>An elegant flowering plant known for its lush green leaves and beautiful white blooms.
+                </p></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Collections -->
+    <section class="max-w-6xl mx-auto mt-10 px-4">
+        <h2 class="text-3xl font-bold text-green-800 mb-4"> Plant Lifestyle Collections </h2>
+        <div class="grid md:grid-cols-3 gap-5">
+            <div class="bg-white p-5 rounded-lg shadow-md">
+                <h3 class="text-xl font-bold">Tropical Paradise</h3>
+                <p class="mt-2">Bring a refreshing tropical atmosphere indoors with lush,
+                vibrant plants that create a natural statement.</p>
+            </div>
+            <div class="bg-white p-5 rounded-lg shadow-md">
+                <h3 class="text-xl font-bold"> Calm & Minimal</h3>
+                <p class="mt-2">Create a peaceful and elegant environment with simple,
+                beautiful plants perfect for modern interiors.</p>
+            </div>
+            <div class="bg-white p-5 rounded-lg shadow-md">
+                <h3 class="text-xl font-bold">Statement Greens</h3>
+                <p class="mt-2">Make your space stand out with bold, eye-catching plants
+                that add character and natural beauty.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plant Care Guides -->
+    <section class="max-w-6xl mx-auto mt-10 px-4">
+        <h2 class="text-3xl font-bold text-green-800 mb-4">Plant Care Guides</h2>
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <ul class="list-disc ml-6 text-gray-700">
+                <li>Water your plant when the top soil feels dry.</li>
+                <li>Keep indoor plants near indirect sunlight.</li>
+                <li>Clean plant leaves once a week.</li>
+                <li>Use a pot with drainage holes.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- About Short Section -->
+    <section class="max-w-6xl mx-auto mt-10 px-4 mb-10">
+        <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-3xl font-bold text-green-800 mb-4">About Blooming Oasis</h2>
+            <p class="text-gray-700">
+                Blooming Oasis started with a simple dream to make homes greener and healthier.
+                We provide indoor plants, care tips, and simple guidance for plant lovers.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center bg-green-700 text-white p-6">
+        <aside>
+            <p>Blooming Oasis Online Plant Store</p>
+            <p id="footerDate"></p>
+        </aside>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
